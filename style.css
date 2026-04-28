@@ -1,0 +1,118 @@
+:root {
+    --japan-red: #BC002D;
+    --dark-text: #2D2D2D;
+    --light-bg: #F9F9F9;
+    --White: #FFFFFF
+}
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.logo { font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size: 1.5rem; font-weight: 700; }
+.logo span {color: var(--japan-red);}
+
+nav ul { list-style: none; display: flex; gap: 20px; }
+nav ul li a { text-decoration: none; color: var(--dark-text); font-weight: bold; }
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://unsplash.com');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);            
+}
+.hero-content { max-width: 700px; padding: 20px; }
+h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 0.5rem; }
+.slogan { font-size: 1.2rem; font-style: italic; margin-bottom: 1.5rem; color: #ffeb3b; }
+.description { font-size: 1.1rem; line-height: 1.6; margin-bottom: 2rem; }
+
+.cta-button {
+    padding: 12px 30px;
+    background-color: var(--japan-red);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.cta-button:hover { background-color: 90022; }
+
+.gallery {
+    padding: 50px 20px;
+    text-align: center;
+}
+.gallery-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+figure {
+    margin: 0;
+    max-width: 200px;
+}
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+figcaption {
+    margin-top: 10px;
+    font-style: italic;
+    color: #555;
+}
+
+@media (max-width: 768) {
+    h1 { font-size: 2rem }
+    nav ul { display: none; }
+    .hero {height: 60vh; }
+}
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.8;
+}
+h1, h2 {
+    color: var(--japan-red);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 1rem;
+    text-align: left;
+    background: var(--white);
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+.hours-table th, .hours-table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+.hours-table th {
+    background-color: var(--japan-red);
+    color: white;
+}
+.hours-table tr:nth-of-type(even) {
+    background-color: f3f3f3;
+}
+@media (max-width: 600px) {
+    .container { margin: 20px auto; }
+    .hours-table { font-size: 0.9rem; }
+}
